@@ -1,0 +1,16 @@
+Origin: NDA Drive
+Label: NDA Drive
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64
+Components: main
+Description: Nguồn cài đặt và cập nhật NDA Drive (pô ảo cho xe)
+MD5Sum:
+ 8f786ea757f8936851ec343c31e98bdb 628 Packages
+ 01a1b4332cc1db95a87a363073de1154 484 Packages.gz
+ 54071fb4911602953dbba783d9184aa6 518 Packages.bz2
+SHA256:
+ 1a842d286e462983d5375c6dfbabf002104ac6fa851074e1564f31c697adfb69 628 Packages
+ a25e8f2673e3ce922048ae21fb2b14794444d2da70e087ccd1af4af6863bd51f 484 Packages.gz
+ eacee34b6c8b9db05129469924c7f53557b34e2c4aa0145203fa1cafa59bc28b 518 Packages.bz2

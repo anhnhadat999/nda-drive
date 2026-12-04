@@ -1,0 +1,16 @@
+Package: com.ndarealty.ndadrive
+Version: 1.8.7
+Architecture: iphoneos-arm64
+Maintainer: NDA Realty
+Installed-Size: 896
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.ndarealty.ndadrive_1.8.7_iphoneos-arm64.deb
+Size: 168168
+MD5sum: 02f6ce1825bd4522293c898ce8714402
+SHA1: 028e465862995e713dfc855759cdf9c792a985e1
+SHA256: 1dfaea54c5d68f9a995a26be03becf9846de28a98aa54b4fc958477fca25bddf
+Section: Tweaks
+Description: Pô ảo cho xe: giả lập tiếng pô xe thể thao (Porsche và các hãng nổi tiếng) theo tốc độ GPS, tự nổ máy khi kết nối Apple CarPlay.
+Author: NDA Realty
+Name: NDA Drive
+
