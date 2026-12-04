@@ -31,7 +31,7 @@
 - Lệnh shell có heredoc chứa chữ giống `rm` có thể bị chặn → viết tệp bằng công cụ Write.
 
 ## 4. Đang chờ chủ dự án gửi
-0. **Kết quả đo CarPlay** (1.8.6: Cài đặt → Âm thanh → "Đo tín hiệu CarPlay": đo tai & mắt + tín hiệu tweak; báo cáo .zip mục `carplay_tin_hieu`, `carplay_tre_do_tai_mat_ms`). Lộ trình: `docs/CARPLAY-DO-TRE.md`. **Kết quả "Kiểm tra đầu ra CarPlay"** (iPhone 1.8.5 tự chạy lần đầu cắm CarPlay; có trong báo cáo .zip mục `carplay_thu_dau_ra`). Báo cáo 24/11: CarPlay không dây VF7 trễ **1035 ms**, 48 kHz stereo.
+0. **Kết quả đo CarPlay** (1.8.6: Cài đặt → Âm thanh → "Đo tín hiệu CarPlay": đo tai & mắt + tín hiệu tweak; báo cáo .zip mục `carplay_tin_hieu`, `carplay_tre_do_tai_mat_ms`). Lộ trình: `docs/CARPLAY-DO-TRE.md`. **Kết quả "Kiểm tra đầu ra CarPlay"** (iPhone 1.8.5 tự chạy lần đầu cắm CarPlay; có trong báo cáo .zip mục `carplay_thu_dau_ra`). Báo cáo 24/11: CarPlay không dây VF7 trễ **1035 ms**, 48 kHz stereo. **04/12: chủ dự án đã thử – VF7 KHÔNG hỗ trợ CarPlay có dây (USB chỉ sạc)** → chỉ còn đường không dây; bỏ hướng "ép có dây".
 1. **Báo cáo 3 máy** (iPhone 1.8.4, A7 0.7.3, web trên VF7) sau 2–3 ngày chạy chung 1 xe (máy gắn chặt, chỉ 1 máy phát tiếng).
 2. ~~Chẩn đoán CarPlay~~: báo cáo 24/11 chỉ có log carkitd (Wi‑Fi/MDM), **không có** airplayd/mediaserverd → chưa biết định dạng mã hoá. Cần khởi động lại iPhone (userspace reboot) để tweak nạp vào airplayd rồi xuất lại.
 3. **Kết quả Kiểm tra âm thanh trên trình duyệt VF7** (Thử 1/2/3) + YouTube trên trình duyệt xe có tiếng không.
